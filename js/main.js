@@ -22,10 +22,11 @@ document.addEventListener('DOMContentLoaded', () => {
    ========================================================================== */
 function initTypewriter() {
   const typewriterElement = document.getElementById('typewriter');
+  const prefixElement = document.getElementById('typewriter-prefix');
   if (!typewriterElement) return;
 
   const roles = [
-    'Aspiring DevOps Engineer',
+    'DevOps Engineer',
     'Cloud Engineer (Azure & AWS)',
     'Terraform IaC Specialist',
     'Site Reliability Engineer (SRE)',
@@ -40,6 +41,10 @@ function initTypewriter() {
 
   function type() {
     const currentRole = roles[roleIndex];
+    if (prefixElement) {
+      const startsWithVowel = /^[AEIOUaeiou]/.test(currentRole);
+      prefixElement.textContent = startsWithVowel ? 'I am an ' : 'I am a ';
+    }
 
     if (isDeleting) {
       typewriterElement.textContent = currentRole.substring(0, charIndex - 1);
