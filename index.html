@@ -1,0 +1,1480 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ravuri Adithya Venkat Kumar | Cloud & DevOps Engineer Portfolio</title>
+  <meta name="description" content="Personal Portfolio & Digital Resume of Ravuri Adithya Venkat Kumar - Aspiring Cloud & DevOps Engineer specializing in Azure, AWS, Terraform, Docker, Kubernetes, and CI/CD Automation.">
+  <meta name="keywords" content="Adithya Venkat Kumar, Cloud Engineer, DevOps Engineer, Terraform, Azure, AWS, Docker, Kubernetes, CI/CD, Digital Resume, Portfolio">
+  <meta name="author" content="Ravuri Adithya Venkat Kumar">
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ravuri Adithya Venkat Kumar | Cloud & DevOps Engineer Portfolio">
+  <meta property="og:description" content="Digital Resume and Project Showcase of Ravuri Adithya Venkat Kumar - DevOps, Cloud Infrastructure, Terraform IaC, and Kubernetes.">
+  <meta property="og:image" content="images/Passport_Size_Image_Adithya_Venkat_Kumar.jpeg">
+  <meta property="og:url" content="https://adithyavenkatkumar.github.io/Portfolio/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230078d4'><path d='M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM10 17l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z'/></svg>">
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Reading Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar-wrapper" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo" aria-label="Home">
+        <span class="logo-prompt">&gt;_</span>
+        <span class="logo-name">Adithya<span class="logo-accent">.dev</span></span>
+        <span class="pulse-dot" title="System Online"></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Right Action Controls -->
+      <div class="nav-actions">
+        <!-- Dark / Light Theme Toggle -->
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme" title="Toggle Dark/Light Mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Resume Download Button -->
+        <a href="resume.pdf" download="Adithya_Venkat_Kumar_Resume.pdf" class="btn btn-outline btn-sm nav-resume-btn" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle Mobile Menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div class="mobile-nav-menu" id="mobile-nav-menu">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#skills" class="mobile-nav-link">Skills</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
+      <a href="#certifications" class="mobile-nav-link">Certifications</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <div class="mobile-nav-footer">
+        <a href="resume.pdf" download="Adithya_Venkat_Kumar_Resume.pdf" class="btn btn-primary btn-block">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero-section">
+      <!-- Background Ambient Glow Orbs -->
+      <div class="ambient-orb orb-1"></div>
+      <div class="ambient-orb orb-2"></div>
+      <div class="ambient-grid"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <!-- Availability Badge -->
+          <div class="status-badge">
+            <span class="status-indicator"></span>
+            <span class="status-text">Available for Cloud &amp; DevOps Engineering Roles</span>
+          </div>
+
+          <!-- Name & Dynamic Title -->
+          <h1 class="hero-title">
+            <span class="greeting">Hello, I'm</span><br>
+            <span class="gradient-text hero-name">Ravuri Adithya Venkat Kumar</span>
+          </h1>
+
+          <!-- Typewriter Title -->
+          <div class="typewriter-container">
+            <span class="typewriter-prefix">I am an </span>
+            <span class="typewriter-text" id="typewriter"></span>
+            <span class="typewriter-cursor">|</span>
+          </div>
+
+          <!-- Short Introduction -->
+          <p class="hero-description">
+            Passionate about <strong>Infrastructure as Code (Terraform)</strong>, <strong>Microsoft Azure &amp; AWS Cloud</strong>, 
+            <strong>Docker &amp; Kubernetes container orchestration</strong>, and automated <strong>CI/CD pipelines</strong>. 
+            Building scalable, observable, and resilient cloud architectures with automation-first principles.
+          </p>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="resume.pdf" download="Adithya_Venkat_Kumar_Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Social Quick Links -->
+          <div class="hero-social-links">
+            <a href="https://github.com/adithyavenkatkumar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile" title="GitHub">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/adithya-venkat-kumar-520062231/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile" title="LinkedIn">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+            </a>
+            <a href="mailto:adithyavenkatkumar8@gmail.com" class="social-icon" aria-label="Send Email" title="adithyavenkatkumar8@gmail.com">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+            <a href="tel:+918121117893" class="social-icon" aria-label="Call Phone" title="+91-8121117893">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Photo & Floating Badges -->
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-glow"></div>
+            <div class="profile-image-wrapper">
+              <img src="images/Passport_Size_Image_Adithya_Venkat_Kumar.jpeg" alt="Ravuri Adithya Venkat Kumar - Cloud & DevOps Engineer" class="profile-img" loading="eager">
+              <div class="profile-border-ring"></div>
+            </div>
+
+            <!-- Floating Tech Badges -->
+            <div class="floating-badge badge-azure" title="Microsoft Azure">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M5.4 19.2l6.2-14.4h4.4L9.8 19.2H5.4zm10.7-5.5l-4.5 4.5 2.3 2.8h7.1l-4.9-7.3z"/>
+              </svg>
+              <span>Azure</span>
+            </div>
+            <div class="floating-badge badge-terraform" title="Terraform IaC">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M1.44 0v7.575l6.561 3.79V3.788L1.44 0zm7.2 4.156v7.575l6.56 3.789V7.945L8.64 4.156zm7.2 4.156v7.575l6.56 3.789V12.1L15.84 8.312zM1.44 8.312v7.575l6.561 3.789V12.1L1.44 8.312zm7.2 4.156v7.575l6.56 3.789v-7.575L8.64 12.468z"/>
+              </svg>
+              <span>Terraform</span>
+            </div>
+            <div class="floating-badge badge-k8s" title="Kubernetes">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M11.99 0L1.75 5.91v12.18L11.99 24l10.26-5.91V5.91L11.99 0zm0 2.21l8.35 4.81-2.9 1.67-5.45-3.15-5.45 3.15-2.9-1.67 8.35-4.81zM3.66 7.78l2.9 1.68v6.08l-2.9-1.67V7.78zm16.68 0v6.08l-2.9 1.67V9.46l2.9-1.68zm-7.35 1.58l4.45 2.57-1.45 2.51-4.45-2.57 1.45-2.51zm-2 0l1.45 2.51-4.45 2.57-1.45-2.51 4.45-2.57zm.01 6.55l3.99 2.3-3.99 2.3-3.99-2.3 3.99-2.3zm-5.46 3.14l2.9 1.67-2.9 1.68-2.9-1.68 2.9-1.67zm12.92 0l2.9 1.67-2.9 1.68-2.9-1.68 2.9-1.67z"/>
+              </svg>
+              <span>K8s &amp; Docker</span>
+            </div>
+            <div class="floating-badge badge-cicd" title="CI/CD Pipelines">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M3 12h6m6 0h6M12 3v6m0 6v6"></path>
+              </svg>
+              <span>CI/CD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Metrics Counter Strip -->
+      <div class="hero-stats-strip">
+        <div class="container stats-container">
+          <div class="stat-item">
+            <span class="stat-number" data-target="36">36+</span>
+            <span class="stat-label">Modular Terraform Modules</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="10">10+</span>
+            <span class="stat-label">Automated Azure Resources</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="92">92%+</span>
+            <span class="stat-label">ML Classification Accuracy</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="3">3+</span>
+            <span class="stat-label">Certifications &amp; Badges</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Career Profile</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Dedicated to crafting resilient cloud architectures, continuous automation, and secure DevOps practices.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Professional Summary & Career Objective -->
+          <div class="about-card summary-card">
+            <div class="card-glow"></div>
+            <h3 class="card-title">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" class="title-icon">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              Professional Summary
+            </h3>
+            <p class="summary-paragraph">
+              <strong>Aspiring DevOps / Site Reliability Engineer</strong> with hands-on exposure to <strong>Infrastructure as Code</strong>, 
+              containerization, and <strong>CI/CD pipelines on Microsoft Azure &amp; AWS</strong>. Skilled in provisioning and automating cloud infrastructure using 
+              <strong>Terraform</strong>, managing containerized workloads with <strong>Docker and Kubernetes</strong>, and building continuous delivery workflows with 
+              <strong>Azure DevOps, Jenkins, and GitHub Actions</strong>.
+            </p>
+            <p class="summary-paragraph">
+              Strong foundation in <strong>Linux system administration</strong>, <strong>Bash scripting</strong>, and monitoring/observability using 
+              <strong>Prometheus, Grafana, and Azure Monitor</strong>.
+            </p>
+
+            <div class="objective-box">
+              <h4 class="objective-title">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 14 14"></polyline>
+                </svg>
+                Career Objective
+              </h4>
+              <p class="objective-text">
+                "Passionate about automation, reliability engineering, and applying cloud-native best practices to build secure, 
+                high-availability, scalable infrastructure for mission-critical enterprise systems."
+              </p>
+            </div>
+
+            <!-- Core Engineering Competencies -->
+            <div class="competencies-list">
+              <div class="competency-chip">
+                <span class="chip-dot"></span>
+                <span>Zero-Secret Infrastructure (Key Vault / KMS)</span>
+              </div>
+              <div class="competency-chip">
+                <span class="chip-dot"></span>
+                <span>Multi-Cloud Landing Zones (Azure &amp; AWS)</span>
+              </div>
+              <div class="competency-chip">
+                <span class="chip-dot"></span>
+                <span>Automated OIDC GitHub Actions CI/CD</span>
+              </div>
+              <div class="competency-chip">
+                <span class="chip-dot"></span>
+                <span>High-Availability Container Deployment</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Educational Background & Personal Details -->
+          <div class="about-card education-card">
+            <div class="card-glow"></div>
+            <h3 class="card-title">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" class="title-icon">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              Educational Background
+            </h3>
+
+            <!-- Education Timeline -->
+            <div class="edu-timeline">
+              <!-- Degree 1 -->
+              <div class="edu-item">
+                <div class="edu-marker"></div>
+                <div class="edu-content">
+                  <div class="edu-header">
+                    <h4 class="edu-degree">Integrated M.Tech in Computer Science &amp; Engineering</h4>
+                    <span class="edu-badge badge-active">2021 &mdash; 2026</span>
+                  </div>
+                  <p class="edu-institution">Vellore Institute of Technology &ndash; AP (VIT-AP University)</p>
+                  <p class="edu-grade"><strong>CGPA:</strong> 7.83 / 10</p>
+                  <ul class="edu-highlights">
+                    <li>Specialization in Cloud Infrastructure, Distributed Systems &amp; DevOps.</li>
+                    <li>Oracle Cloud Infrastructure 2024 Generative AI Certified Professional.</li>
+                    <li>Volunteer Coordinator for University Engineering Clinics Expo.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Degree 2 -->
+              <div class="edu-item">
+                <div class="edu-marker"></div>
+                <div class="edu-content">
+                  <div class="edu-header">
+                    <h4 class="edu-degree">Intermediate (MPC &ndash; Math, Physics, Chemistry)</h4>
+                    <span class="edu-badge">2019 &mdash; 2021</span>
+                  </div>
+                  <p class="edu-institution">Narayana Junior College, Andhra Pradesh</p>
+                  <p class="edu-grade"><strong>CGPA:</strong> 6.94 / 10</p>
+                </div>
+              </div>
+
+              <!-- Degree 3 -->
+              <div class="edu-item">
+                <div class="edu-marker"></div>
+                <div class="edu-content">
+                  <div class="edu-header">
+                    <h4 class="edu-degree">Secondary School Certificate (SSC)</h4>
+                    <span class="edu-badge">2019</span>
+                  </div>
+                  <p class="edu-institution">Oxford IIT School, Andhra Pradesh</p>
+                  <p class="edu-grade"><strong>CGPA:</strong> 9.0 / 10</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Languages & Interests Quick Row -->
+            <div class="traits-row">
+              <div class="trait-block">
+                <span class="trait-label">Languages:</span>
+                <span class="trait-tags">English &bull; Telugu &bull; Hindi</span>
+              </div>
+              <div class="trait-block">
+                <span class="trait-label">Interests &amp; Hobbies:</span>
+                <span class="trait-tags">Basketball &bull; Drawing &bull; Cloud Architecture</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Core Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Categorized breakdown of cloud, automation, orchestration, and software engineering proficiencies.</p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="skills-filter-tabs" role="tablist">
+          <button class="filter-tab active" data-filter="all">All Skills</button>
+          <button class="filter-tab" data-filter="cloud">Cloud &amp; IaC</button>
+          <button class="filter-tab" data-filter="devops">DevOps &amp; Containers</button>
+          <button class="filter-tab" data-filter="sysadmin">Linux &amp; Scripting</button>
+          <button class="filter-tab" data-filter="monitoring">Monitoring &amp; Tools</button>
+        </div>
+
+        <!-- Categorized Skills Grid -->
+        <div class="skills-category-grid">
+          <!-- Category 1: Cloud Platforms -->
+          <div class="skill-category-card" data-category="cloud">
+            <div class="category-header">
+              <div class="category-icon cloud-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="category-name">Cloud Platforms</h3>
+                <span class="category-tag">Public &amp; Hybrid Cloud</span>
+              </div>
+            </div>
+
+            <div class="skill-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Microsoft Azure</span>
+                    <span class="skill-level-badge">Advanced</span>
+                  </div>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
+                <span class="skill-desc">VNets, VMs, Key Vault, NSGs, NICs, Azure CLI, Azure Monitor, RBAC</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Amazon Web Services (AWS)</span>
+                    <span class="skill-level-badge">Proficient</span>
+                  </div>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 80%;"></div></div>
+                <span class="skill-desc">EC2, VPC, S3, IAM, CloudWatch, AWS KMS, Security Groups</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Infrastructure as Code (IaC) -->
+          <div class="skill-category-card" data-category="cloud">
+            <div class="category-header">
+              <div class="category-icon iac-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M1.44 0v7.575l6.561 3.79V3.788L1.44 0zm7.2 4.156v7.575l6.56 3.789V7.945L8.64 4.156zm7.2 4.156v7.575l6.56 3.789V12.1L15.84 8.312zM1.44 8.312v7.575l6.561 3.789V12.1L1.44 8.312zm7.2 4.156v7.575l6.56 3.789v-7.575L8.64 12.468z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="category-name">Infrastructure as Code</h3>
+                <span class="category-tag">Declarative Orchestration</span>
+              </div>
+            </div>
+
+            <div class="skill-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Terraform (HCL)</span>
+                    <span class="skill-level-badge">Advanced</span>
+                  </div>
+                  <span class="skill-percentage">92%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 92%;"></div></div>
+                <span class="skill-desc">Modular HCL, 36+ Modules, Remote State Management, Dynamic Blocks, Map Definitions</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Terraform Workflows</span>
+                    <span class="skill-level-badge">Advanced</span>
+                  </div>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
+                <span class="skill-desc">init, validate, plan, apply, destroy lifecycle &amp; automated state locking</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Containers & Orchestration -->
+          <div class="skill-category-card" data-category="devops">
+            <div class="category-header">
+              <div class="category-icon docker-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185zm0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.186.185.186zm-2.93 2.714h2.118a.185.185 0 00.185-.185V9.006a.185.185 0 00-.185-.186H8.099a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185zm0-2.715h2.118a.187.187 0 00.185-.186V6.29a.186.186 0 00-.185-.185H8.099a.185.185 0 00-.185.185v1.887c0 .102.083.186.185.186zm-2.93 2.715h2.12a.186.186 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185zm-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185zm13.344 3.737c-.314-.186-.882-.294-1.636-.294-.383 0-.804.03-1.258.086-.345.042-.69.112-1.025.21-.375.11-.75.247-1.116.41-.884.394-1.67.925-2.348 1.583-.69.67-1.238 1.48-1.63 2.404-.393.92-.588 1.916-.58 2.96v.122c.007.45.105.88.293 1.272.2.417.492.77.854 1.037.375.275.816.425 1.306.442h9.278c.84 0 1.634-.33 2.227-.923.593-.593.923-1.387.923-2.227 0-1.89-1.037-3.52-2.584-4.39-.704-.398-1.5-.623-2.338-.64-.23 0-.46.017-.687.05z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="category-name">Containers &amp; Orchestration</h3>
+                <span class="category-tag">Microservices</span>
+              </div>
+            </div>
+
+            <div class="skill-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Docker</span>
+                    <span class="skill-level-badge">Advanced</span>
+                  </div>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 88%;"></div></div>
+                <span class="skill-desc">Containerization, Multi-stage Dockerfiles, Docker Compose, Image Optimization</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Kubernetes (K8s)</span>
+                    <span class="skill-level-badge">Proficient</span>
+                  </div>
+                  <span class="skill-percentage">82%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 82%;"></div></div>
+                <span class="skill-desc">Pods, Deployments, Services, ConfigMaps, Ingress, Rolling Updates, Self-healing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: CI/CD Pipelines -->
+          <div class="skill-category-card" data-category="devops">
+            <div class="category-header">
+              <div class="category-icon cicd-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"></path>
+                  <path d="M2 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"></path>
+                  <path d="M7 21h10"></path>
+                  <path d="M12 3v18"></path>
+                  <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="category-name">CI/CD Automation</h3>
+                <span class="category-tag">Continuous Delivery</span>
+              </div>
+            </div>
+
+            <div class="skill-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">GitHub Actions &amp; OIDC</span>
+                    <span class="skill-level-badge">Advanced</span>
+                  </div>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
+                <span class="skill-desc">Passwordless OIDC cloud auth, automated testing, plan/apply pipelines</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Azure DevOps &amp; Jenkins</span>
+                    <span class="skill-level-badge">Proficient</span>
+                  </div>
+                  <span class="skill-percentage">82%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 82%;"></div></div>
+                <span class="skill-desc">YAML pipelines, multi-stage release gates, artifact storage, Jenkins declarative jobs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Operating Systems & Scripting -->
+          <div class="skill-category-card" data-category="sysadmin">
+            <div class="category-header">
+              <div class="category-icon linux-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M12 0C8.686 0 6 2.686 6 6c0 1.54.582 2.946 1.543 4.01C5.07 11.238 3 13.882 3 17c0 3.866 4.03 7 9 7s9-3.134 9-7c0-3.118-2.07-5.762-4.543-6.99C17.418 8.946 18 7.54 18 6c0-3.314-2.686-6-6-6zm0 2c2.21 0 4 1.79 4 4 0 1.25-.573 2.37-1.477 3.104l-.845.69.898.618C16.598 11.787 18 13.682 18 16c0 2.757-3.14 5-7 5s-7-2.243-7-5c0-2.318 1.402-4.213 3.424-5.588l.898-.618-.845-.69C6.573 8.37 6 7.25 6 6c0-2.21 1.79-4 4-4z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="category-name">Linux &amp; Scripting</h3>
+                <span class="category-tag">Systems Administration</span>
+              </div>
+            </div>
+
+            <div class="skill-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Linux Administration &amp; Bash</span>
+                    <span class="skill-level-badge">Advanced</span>
+                  </div>
+                  <span class="skill-percentage">92%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 92%;"></div></div>
+                <span class="skill-desc">Ubuntu / Debian / CentOS, Bash automation, cron, systemd services, SSH hardening, iptables</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Python &amp; Windows Server</span>
+                    <span class="skill-level-badge">Proficient</span>
+                  </div>
+                  <span class="skill-percentage">84%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 84%;"></div></div>
+                <span class="skill-desc">Flask web frameworks, NumPy, Pandas, Scikit-learn, automation scripts, Windows Server administration</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 6: Observability, Version Control & Databases -->
+          <div class="skill-category-card" data-category="monitoring">
+            <div class="category-header">
+              <div class="category-icon monitor-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="category-name">Monitoring &amp; Tooling</h3>
+                <span class="category-tag">Observability &amp; DBs</span>
+              </div>
+            </div>
+
+            <div class="skill-items-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Prometheus &amp; Grafana</span>
+                    <span class="skill-level-badge">Proficient</span>
+                  </div>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 85%;"></div></div>
+                <span class="skill-desc">Metrics collection, Node Exporter, alert rules, custom Grafana observability dashboards</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <div class="skill-title-group">
+                    <span class="skill-name">Git, GitHub &amp; MySQL</span>
+                    <span class="skill-level-badge">Advanced</span>
+                  </div>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 88%;"></div></div>
+                <span class="skill-desc">Git branching strategies, PR reviews, VS Code, MySQL relational databases &amp; schemas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Hands-on Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Production-grade infrastructure as code, cloud architectures, and machine learning deployments.</p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="projects-filter-bar">
+          <button class="project-filter-btn active" data-category="all">All Projects</button>
+          <button class="project-filter-btn" data-category="cloud">Cloud &amp; DevOps</button>
+          <button class="project-filter-btn" data-category="ml">Machine Learning &amp; AI</button>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="projects-grid">
+          <!-- PROJECT 1: Azure Multi-OS VM Infrastructure with Terraform -->
+          <article class="project-card" data-category="cloud">
+            <div class="project-card-glow"></div>
+            <!-- Image / Architecture Preview with Zoom Overlay -->
+            <div class="project-media-wrapper" onclick="openLightbox('images/azure-terraform.png', 'Azure Multi-OS VM Infrastructure Architecture Diagram')">
+              <img src="images/azure-terraform.png" alt="Azure Multi-OS VM Infrastructure Architecture Diagram with Terraform" class="project-media-img" loading="lazy">
+              <div class="media-overlay">
+                <span class="overlay-badge">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Click to View Full Architecture Diagram
+                </span>
+              </div>
+              <span class="project-year-badge">2026 &bull; Cloud &amp; DevOps</span>
+            </div>
+
+            <!-- Project Body -->
+            <div class="project-body">
+              <div class="project-header-row">
+                <h3 class="project-title">Azure Multi-OS VM Infrastructure with Terraform</h3>
+                <span class="badge-featured">Featured IaC</span>
+              </div>
+
+              <div class="project-role-badge">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Role: DevOps / Infrastructure Engineer</span>
+              </div>
+
+              <p class="project-description">
+                Designed and deployed a production-grade, modular Terraform infrastructure solution for provisioning 
+                <strong>Linux and Windows Virtual Machines on Microsoft Azure</strong>, encompassing networking isolation, security groups, 
+                dynamic subnetting, and zero-secret credential management.
+              </p>
+
+              <!-- Tech Stack Badges -->
+              <div class="tech-stack-badges">
+                <span class="tech-badge">Terraform</span>
+                <span class="tech-badge">Microsoft Azure</span>
+                <span class="tech-badge">Azure Key Vault</span>
+                <span class="tech-badge">VNets &amp; Subnets</span>
+                <span class="tech-badge">NSGs &amp; NICs</span>
+                <span class="tech-badge">Azure CLI</span>
+                <span class="tech-badge">Bash</span>
+              </div>
+
+              <!-- Implementation Steps Accordion -->
+              <div class="implementation-box">
+                <div class="impl-title">Implementation Steps:</div>
+                <ol class="impl-steps-list">
+                  <li><strong>Modular Architecture:</strong> Engineered 10 reusable Terraform child modules for VMs, VNets, Subnets, NSGs, and Public IPs.</li>
+                  <li><strong>Zero-Secret Management:</strong> Integrated Azure Key Vault to securely generate and retrieve VM admin credentials, eliminating hardcoded passwords.</li>
+                  <li><strong>Data-Driven Provisioning:</strong> Implemented map-based HCL object definitions to dynamically spawn heterogeneous workloads.</li>
+                  <li><strong>Lifecycle Automation:</strong> Standardized full Terraform lifecycle workflows (init &rarr; validate &rarr; plan &rarr; apply &rarr; destroy).</li>
+                </ol>
+              </div>
+
+              <!-- Challenges & Outcomes -->
+              <div class="project-meta-two-col">
+                <div class="meta-col">
+                  <span class="meta-col-title text-warning">Challenges Overcome</span>
+                  <p class="meta-col-text">Configuring map-based dynamic resource blocks in HCL for mixed Linux/Windows OS configurations while seamlessly passing Key Vault secrets.</p>
+                </div>
+                <div class="meta-col">
+                  <span class="meta-col-title text-success">Key Outcomes</span>
+                  <p class="meta-col-text">Achieved 100% reproducible IaC deployment in &lt;5 minutes, eliminated hardcoded secrets, and enforced automated network security policies.</p>
+                </div>
+              </div>
+
+              <!-- Project Action Links -->
+              <div class="project-actions">
+                <a href="https://github.com/adithyavenkatkumar/azure-windows-linux-vm-terraform" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+                <button class="btn btn-outline btn-sm" onclick="openLightbox('images/azure-terraform.png', 'Azure Multi-OS VM Infrastructure Architecture Diagram')">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                    <polyline points="21 15 16 10 5 21"></polyline>
+                  </svg>
+                  <span>View Diagram</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Module_Forge – Multi-Cloud Terraform Framework -->
+          <article class="project-card" data-category="cloud">
+            <div class="project-card-glow"></div>
+            <!-- Image / Architecture Preview with Zoom Overlay -->
+            <div class="project-media-wrapper" onclick="openLightbox('images/module-forge.png', 'Module_Forge Multi-Cloud Terraform Infrastructure Framework')">
+              <img src="images/module-forge.png" alt="Module_Forge Multi-Cloud Terraform Infrastructure Framework" class="project-media-img" loading="lazy">
+              <div class="media-overlay">
+                <span class="overlay-badge">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Click to View Full Architecture Diagram
+                </span>
+              </div>
+              <span class="project-year-badge">2026 &bull; Multi-Cloud IaC</span>
+            </div>
+
+            <!-- Project Body -->
+            <div class="project-body">
+              <div class="project-header-row">
+                <h3 class="project-title">Module_Forge – Multi-Cloud Terraform Infrastructure Framework</h3>
+                <span class="badge-featured">36 Reusable Modules</span>
+              </div>
+
+              <div class="project-role-badge">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Role: Lead Cloud Architect &amp; DevOps Engineer</span>
+              </div>
+
+              <p class="project-description">
+                Engineered an enterprise-grade, modular Infrastructure as Code framework containing <strong>36 reusable child modules</strong> 
+                spanning Microsoft Azure and Amazon Web Services (AWS). Features 5 isolated environment landing zones (Dev, Test, Staging, Prod, DR) 
+                and passwordless OIDC GitHub Actions CI/CD automation.
+              </p>
+
+              <!-- Tech Stack Badges -->
+              <div class="tech-stack-badges">
+                <span class="tech-badge">Terraform (HCL)</span>
+                <span class="tech-badge">Microsoft Azure</span>
+                <span class="tech-badge">AWS</span>
+                <span class="tech-badge">GitHub Actions OIDC</span>
+                <span class="tech-badge">Azure Key Vault</span>
+                <span class="tech-badge">AWS KMS</span>
+                <span class="tech-badge">Multi-Cloud</span>
+              </div>
+
+              <!-- Implementation Steps Accordion -->
+              <div class="implementation-box">
+                <div class="impl-title">Implementation Steps:</div>
+                <ol class="impl-steps-list">
+                  <li><strong>Module Taxonomy:</strong> Architected 36 independent, parameter-driven child modules across compute, storage, networking, and IAM.</li>
+                  <li><strong>Multi-Environment Strategy:</strong> Separated state across 5 environments (Dev, Test, Staging, Prod, DR) with remote state locking.</li>
+                  <li><strong>Zero-Secret OIDC CI/CD:</strong> Implemented passwordless GitHub Actions authentication with Azure and AWS federated identity.</li>
+                  <li><strong>Landing Zone Deployment:</strong> Automated enterprise VPCs/VNets, subnets, route tables, security groups, and encryption keys.</li>
+                </ol>
+              </div>
+
+              <!-- Challenges & Outcomes -->
+              <div class="project-meta-two-col">
+                <div class="meta-col">
+                  <span class="meta-col-title text-warning">Challenges Overcome</span>
+                  <p class="meta-col-text">Harmonizing differing cloud provider parameters and state outputs between Azure and AWS while eliminating long-lived credentials.</p>
+                </div>
+                <div class="meta-col">
+                  <span class="meta-col-title text-success">Key Outcomes</span>
+                  <p class="meta-col-text">36 standardized modules deployed across 5 isolated environments, 100% zero-secret automated deployments, zero manual drift.</p>
+                </div>
+              </div>
+
+              <!-- Project Action Links -->
+              <div class="project-actions">
+                <a href="https://github.com/adithyavenkatkumar/Module_Forge" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+                <button class="btn btn-outline btn-sm" onclick="openLightbox('images/module-forge.png', 'Module_Forge Multi-Cloud Terraform Framework Architecture Diagram')">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                    <polyline points="21 15 16 10 5 21"></polyline>
+                  </svg>
+                  <span>View Diagram</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: Email Spam Detection System -->
+          <article class="project-card" data-category="ml">
+            <div class="project-card-glow"></div>
+            <!-- Image / Architecture Preview with Zoom Overlay -->
+            <div class="project-media-wrapper" onclick="openLightbox('images/spam-detection.png', 'Email Spam Detection System Dashboard & Architecture')">
+              <img src="images/spam-detection.png" alt="Email Spam Detection System UI & Architecture" class="project-media-img" loading="lazy">
+              <div class="media-overlay">
+                <span class="overlay-badge">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Click to View Full Screenshot &amp; UI
+                </span>
+              </div>
+              <span class="project-year-badge">2025 &bull; Machine Learning</span>
+            </div>
+
+            <!-- Project Body -->
+            <div class="project-body">
+              <div class="project-header-row">
+                <h3 class="project-title">Email Spam Detection System</h3>
+                <span class="badge-featured">92%+ Accuracy</span>
+              </div>
+
+              <div class="project-role-badge">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Role: Machine Learning &amp; Web Developer</span>
+              </div>
+
+              <p class="project-description">
+                Developed an end-to-end machine learning web application using <strong>Python, Scikit-learn, and Flask</strong> 
+                to classify emails as legitimate or malicious spam. Preprocessed high-dimensional text datasets and delivered 
+                real-time inference with sub-second response times.
+              </p>
+
+              <!-- Tech Stack Badges -->
+              <div class="tech-stack-badges">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">Flask</span>
+                <span class="tech-badge">Scikit-learn</span>
+                <span class="tech-badge">Naive Bayes</span>
+                <span class="tech-badge">Pandas</span>
+                <span class="tech-badge">NumPy</span>
+                <span class="tech-badge">NLP</span>
+              </div>
+
+              <!-- Implementation Steps Accordion -->
+              <div class="implementation-box">
+                <div class="impl-title">Implementation Steps:</div>
+                <ol class="impl-steps-list">
+                  <li><strong>Data Engineering:</strong> Cleaned, tokenized, and extracted TF-IDF vectorized features from email corpuses using Pandas and NumPy.</li>
+                  <li><strong>Model Development:</strong> Trained a Multinomial Naive Bayes classifier evaluating precision, recall, and ROC-AUC scores.</li>
+                  <li><strong>Flask API Integration:</strong> Wrapped the serialized pipeline in a modular Flask REST backend with health and predict endpoints.</li>
+                  <li><strong>Web UI Interface:</strong> Designed a responsive web interface allowing users to submit messages and view live prediction confidence.</li>
+                </ol>
+              </div>
+
+              <!-- Challenges & Outcomes -->
+              <div class="project-meta-two-col">
+                <div class="meta-col">
+                  <span class="meta-col-title text-warning">Challenges Overcome</span>
+                  <p class="meta-col-text">Handling sparse, noisy vocabulary in text data and optimizing feature vectorization for instant web inference.</p>
+                </div>
+                <div class="meta-col">
+                  <span class="meta-col-title text-success">Key Outcomes</span>
+                  <p class="meta-col-text">Achieved over 92% classification accuracy and deployed an automated, real-time prediction service for email filtering.</p>
+                </div>
+              </div>
+
+              <!-- Project Action Links -->
+              <div class="project-actions">
+                <a href="https://github.com/adithyavenkatkumar/spam-detection" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+                <button class="btn btn-outline btn-sm" onclick="openLightbox('images/spam-detection.png', 'Email Spam Detection System UI & Architecture')">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                    <polyline points="21 15 16 10 5 21"></polyline>
+                  </svg>
+                  <span>View UI &amp; Specs</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: Terraform Azure Hub-Spoke VNet Peering -->
+          <article class="project-card" data-category="cloud">
+            <div class="project-card-glow"></div>
+            <div class="project-body project-body-standalone">
+              <div class="project-header-row">
+                <h3 class="project-title">Terraform Azure Hub-Spoke VNet Peering &amp; Hybrid VPN</h3>
+                <span class="badge-featured">Networking IaC</span>
+              </div>
+
+              <div class="project-role-badge">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Role: Cloud Network &amp; Security Engineer</span>
+              </div>
+
+              <p class="project-description">
+                Engineered an enterprise hub-and-spoke virtual network architecture on Microsoft Azure with Terraform. 
+                Configured centralized routing, virtual network gateways, site-to-site VPN peering with AWS, and 
+                granular Network Security Group (NSG) isolation.
+              </p>
+
+              <!-- Tech Stack Badges -->
+              <div class="tech-stack-badges">
+                <span class="tech-badge">Terraform</span>
+                <span class="tech-badge">Azure VNet Peering</span>
+                <span class="tech-badge">Gateway Subnets</span>
+                <span class="tech-badge">Azure VPN Gateway</span>
+                <span class="tech-badge">AWS VPC</span>
+                <span class="tech-badge">Hybrid Cloud</span>
+              </div>
+
+              <!-- Implementation Steps -->
+              <div class="implementation-box">
+                <div class="impl-title">Implementation Steps:</div>
+                <ol class="impl-steps-list">
+                  <li><strong>Hub Architecture:</strong> Deployed a central Hub VNet housing shared network appliances and VPN Gateways.</li>
+                  <li><strong>Spoke Segregation:</strong> Provisioned isolated Spoke VNets with non-overlapping IP CIDR blocks and NSG rules.</li>
+                  <li><strong>Bidirectional Peering:</strong> Automated peering connections and gateway transit between Hub and Spoke topologies.</li>
+                  <li><strong>Hybrid Connectivity:</strong> Established IPsec tunnels connecting Azure virtual network gateways to AWS VPCs.</li>
+                </ol>
+              </div>
+
+              <!-- Project Action Links -->
+              <div class="project-actions">
+                <a href="https://github.com/adithyavenkatkumar/terraform_azure_hub-spoke_vnet_peering" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+                <a href="https://github.com/adithyavenkatkumar/VPN-Site-to-Site-Connection-Between-AWS-and-Azure" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                    <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                    <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                    <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                  </svg>
+                  <span>AWS-Azure VPN Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WORK EXPERIENCE & ACADEMIC LEADERSHIP SECTION -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Career Journey</span>
+          <h2 class="section-title">Experience &amp; Leadership</h2>
+          <p class="section-subtitle">Academic project engineering, technical volunteering, and university leadership roles.</p>
+        </div>
+
+        <div class="experience-timeline">
+          <!-- Role 1 -->
+          <div class="exp-card">
+            <div class="exp-marker"></div>
+            <div class="exp-header">
+              <div class="exp-role-info">
+                <h3 class="exp-role">Cloud &amp; DevOps Capstone Project Engineer</h3>
+                <span class="exp-company">VIT-AP University &bull; Amaravati, India</span>
+              </div>
+              <span class="exp-duration">2024 &mdash; 2026</span>
+            </div>
+            <p class="exp-summary">
+              Architected end-to-end cloud infrastructure automation projects and multi-cloud landing zones 
+              as part of the Integrated M.Tech Capstone curriculum.
+            </p>
+            <ul class="exp-bullets">
+              <li>Engineered 36+ modular Terraform HCL templates for provisioning Microsoft Azure and AWS resources adhering to CIS benchmarks.</li>
+              <li>Configured zero-secret CI/CD pipelines in GitHub Actions using OpenID Connect (OIDC) federated authentication.</li>
+              <li>Maintained containerized microservices deployments with Docker and Kubernetes, configuring health probes and automated rollbacks.</li>
+              <li>Documented complete infrastructure runbooks, architecture diagrams, and disaster recovery procedures.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Terraform</span>
+              <span>Azure Key Vault</span>
+              <span>GitHub Actions OIDC</span>
+              <span>Docker &amp; K8s</span>
+              <span>Multi-Cloud Architecture</span>
+            </div>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="exp-card">
+            <div class="exp-marker"></div>
+            <div class="exp-header">
+              <div class="exp-role-info">
+                <h3 class="exp-role">Technical Volunteer &amp; Event Coordinator</h3>
+                <span class="exp-company">Engineering Clinics Expo &bull; VIT-AP University</span>
+              </div>
+              <span class="exp-duration">Fall 2022 &mdash; 2023</span>
+            </div>
+            <p class="exp-summary">
+              Selected by faculty coordinators to organize, manage, and facilitate the flagship engineering project expo 
+              across multiple university departments.
+            </p>
+            <ul class="exp-bullets">
+              <li>Coordinated technical logistics and demonstration stalls for 500+ student teams, evaluating engineering prototypes.</li>
+              <li>Liaised with faculty evaluators and industry judges to facilitate seamless scoring and feedback sessions.</li>
+              <li>Awarded the official university volunteer badge and certificate of commendation.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Event Operations</span>
+              <span>Technical Coordination</span>
+              <span>Cross-Team Leadership</span>
+              <span>Public Communication</span>
+            </div>
+          </div>
+
+          <!-- Role 3 -->
+          <div class="exp-card">
+            <div class="exp-marker"></div>
+            <div class="exp-header">
+              <div class="exp-role-info">
+                <h3 class="exp-role">Technical Marketing Member</h3>
+                <span class="exp-company">Pennify Chapter &bull; VIT-AP University Chapter</span>
+              </div>
+              <span class="exp-duration">2022 &mdash; 2023</span>
+            </div>
+            <p class="exp-summary">
+              Contributed to community expansion, technical workshop promotion, and digital content distribution for student developers.
+            </p>
+            <ul class="exp-bullets">
+              <li>Executed digital awareness campaigns for coding hackathons, webinars, and technical workshops.</li>
+              <li>Collaborated with the creative and development leads to produce engaging content for social platforms.</li>
+              <li>Achieved a 35% increase in student engagement across campus tech events.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Technical Outreach</span>
+              <span>Community Engagement</span>
+              <span>Digital Marketing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CERTIFICATIONS & BADGES SECTION -->
+    <section id="certifications" class="section certifications-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Verified Credentials</span>
+          <h2 class="section-title">Certifications &amp; Badges</h2>
+          <p class="section-subtitle">Industry credentials, vendor badges, and university recognition with verification links.</p>
+        </div>
+
+        <div class="certifications-grid">
+          <!-- Cert 1: Oracle Cloud Infrastructure 2024 Generative AI -->
+          <div class="cert-card">
+            <div class="cert-glow"></div>
+            <div class="cert-header">
+              <div class="cert-icon-wrapper oracle-glow">
+                <!-- Oracle Badge Graphic -->
+                <svg viewBox="0 0 24 24" width="36" height="36" fill="#F80000">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+                  <path d="M12 6c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z"/>
+                </svg>
+              </div>
+              <span class="cert-status-badge">Certified Professional</span>
+            </div>
+
+            <h3 class="cert-title">Oracle Cloud Infrastructure 2024 Generative AI Certified Professional</h3>
+            <p class="cert-issuer"><strong>Issuing Organization:</strong> Oracle Cloud Infrastructure</p>
+            <p class="cert-id"><strong>Credential ID:</strong> <code>OCI-GENAI-9202050C</code> &bull; <strong>Year:</strong> 2024</p>
+
+            <div class="cert-skills">
+              <span class="cert-skill-tag">OCI Generative AI</span>
+              <span class="cert-skill-tag">LLM Architecture</span>
+              <span class="cert-skill-tag">OCI AI Services</span>
+              <span class="cert-skill-tag">Cloud Infrastructure</span>
+            </div>
+
+            <div class="cert-actions">
+              <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=9202050C2040B5764F3550066B1D6B1593D9487BBCE9D73EA89C82963E133CD2" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>Verify Credential Badge</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Cert 2: Engineering Clinics Expo Volunteer Badge -->
+          <div class="cert-card">
+            <div class="cert-glow"></div>
+            <div class="cert-header">
+              <div class="cert-icon-wrapper university-glow">
+                <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#38bdf8" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <span class="cert-status-badge">Official Badge</span>
+            </div>
+
+            <h3 class="cert-title">Certificate of Volunteer &ndash; Engineering Clinics Expo</h3>
+            <p class="cert-issuer"><strong>Issuing Organization:</strong> VIT-AP University</p>
+            <p class="cert-id"><strong>Credential ID:</strong> <code>VITAP-ECE-2022-23</code> &bull; <strong>Year:</strong> Fall 2022&ndash;23</p>
+
+            <div class="cert-skills">
+              <span class="cert-skill-tag">Technical Expo</span>
+              <span class="cert-skill-tag">Volunteer Leadership</span>
+              <span class="cert-skill-tag">Event Coordination</span>
+            </div>
+
+            <div class="cert-actions">
+              <a href="https://certificate.givemycertificate.com/c/81a3c18f-8420-4d38-a76f-2b7dfded41c7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>Verify on GiveMyCertificate</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Cert 3: Pennify Chapter Marketing Member -->
+          <div class="cert-card">
+            <div class="cert-glow"></div>
+            <div class="cert-header">
+              <div class="cert-icon-wrapper community-glow">
+                <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#10b981" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <span class="cert-status-badge">Chapter Certificate</span>
+            </div>
+
+            <h3 class="cert-title">Marketing Member at Pennify Chapter</h3>
+            <p class="cert-issuer"><strong>Issuing Organization:</strong> VIT-AP University Chapter</p>
+            <p class="cert-id"><strong>Credential ID:</strong> <code>PENNIFY-MKTG-VITAP</code> &bull; <strong>Year:</strong> 2022&ndash;2023</p>
+
+            <div class="cert-skills">
+              <span class="cert-skill-tag">Technical Marketing</span>
+              <span class="cert-skill-tag">Community Outreach</span>
+              <span class="cert-skill-tag">Event Promotion</span>
+            </div>
+
+            <div class="cert-actions">
+              <a href="https://www.linkedin.com/in/adithya-venkat-kumar-520062231/overlay/Certifications/666614736/treasury?profileId=ACoAADnZxmgBbN5soVVeBwdceuSrOHhonqtFmTs" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>Verify on LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Cert 4: Microsoft AI Skills Challenge -->
+          <div class="cert-card">
+            <div class="cert-glow"></div>
+            <div class="cert-header">
+              <div class="cert-icon-wrapper microsoft-glow">
+                <svg viewBox="0 0 24 24" width="36" height="36" fill="#00A4EF">
+                  <path d="M0 0h11v11H0zM13 0h11v11H13zM0 13h11v11H0zM13 13h11v11H13z"/>
+                </svg>
+              </div>
+              <span class="cert-status-badge">Microsoft Badge</span>
+            </div>
+
+            <h3 class="cert-title">Microsoft Learn AI Skills Challenge</h3>
+            <p class="cert-issuer"><strong>Issuing Organization:</strong> Microsoft Learn</p>
+            <p class="cert-id"><strong>Credential:</strong> <code>MS-AI-SKILLS-CHALLENGE</code> &bull; <strong>Year:</strong> 2023</p>
+
+            <div class="cert-skills">
+              <span class="cert-skill-tag">Azure Machine Learning</span>
+              <span class="cert-skill-tag">Cognitive Services</span>
+              <span class="cert-skill-tag">Model Training</span>
+            </div>
+
+            <div class="cert-actions">
+              <button class="btn btn-outline btn-sm" onclick="openLightbox('images/certs/AI Skills Challenge - badge - EN-US.png', 'Microsoft Learn AI Skills Challenge Badge')">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                <span>View Official Badge</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Feel free to reach out for full-time cloud/DevOps roles, collaborations, or technical discussions.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Contact Details Cards -->
+          <div class="contact-info-panel">
+            <div class="contact-card">
+              <div class="contact-icon email-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Email Address</span>
+                <a href="mailto:adithyavenkatkumar8@gmail.com" class="contact-value link-highlight">adithyavenkatkumar8@gmail.com</a>
+              </div>
+              <button class="copy-btn" onclick="copyToClipboard('adithyavenkatkumar8@gmail.com', this)" aria-label="Copy Email" title="Copy Email">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon phone-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Phone &amp; WhatsApp</span>
+                <a href="tel:+918121117893" class="contact-value link-highlight">+91-8121117893</a>
+              </div>
+              <button class="copy-btn" onclick="copyToClipboard('+918121117893', this)" aria-label="Copy Phone" title="Copy Phone Number">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon linkedin-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">LinkedIn Profile</span>
+                <a href="https://www.linkedin.com/in/adithya-venkat-kumar-520062231/" target="_blank" rel="noopener noreferrer" class="contact-value link-highlight">adithya-venkat-kumar</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon github-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">GitHub Repositories</span>
+                <a href="https://github.com/adithyavenkatkumar" target="_blank" rel="noopener noreferrer" class="contact-value link-highlight">github.com/adithyavenkatkumar</a>
+              </div>
+            </div>
+
+            <div class="location-banner">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Based in <strong>Amaravati / Bangalore, India</strong> &bull; Open to Remote &amp; Onsite Roles</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Working Contact Form -->
+          <div class="contact-form-panel">
+            <div class="form-wrapper">
+              <h3 class="form-title">Send Me a Message</h3>
+              <p class="form-subtitle">Have a question, job opening, or project idea? Drop your details below.</p>
+
+              <form id="contact-form" action="https://formspree.io/f/xrbgnkwd" method="POST" class="contact-form">
+                <!-- Form Status Alert Box -->
+                <div id="form-status" class="form-status-alert hidden" role="alert"></div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name" class="form-label">Your Name <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="e.g. John Doe" required autocomplete="name">
+                  </div>
+                  <div class="form-group">
+                    <label for="email" class="form-label">Your Email <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required autocomplete="email">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="subject" class="form-label">Subject <span class="required">*</span></label>
+                  <input type="text" id="subject" name="subject" class="form-input" placeholder="Cloud / DevOps Opportunity" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="message" class="form-label">Your Message <span class="required">*</span></label>
+                  <textarea id="message" name="message" rows="5" class="form-textarea" placeholder="Hi Adithya, I reviewed your digital resume and would like to connect regarding..." required></textarea>
+                </div>
+
+                <button type="submit" id="submit-btn" class="btn btn-primary btn-block submit-btn">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" class="send-icon">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                  <span id="submit-text">Send Message</span>
+                  <div class="spinner hidden" id="submit-spinner"></div>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo">
+            <span class="logo-prompt">&gt;_</span>
+            <span class="logo-name">Ravuri Adithya Venkat Kumar</span>
+          </a>
+          <p class="footer-tagline">Building resilient, automated, and observable cloud infrastructure.</p>
+        </div>
+
+        <div class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Ravuri Adithya Venkat Kumar. All rights reserved. &bull; Hosted on GitHub Pages</p>
+        <div class="footer-links">
+          <a href="https://github.com/adithyavenkatkumar" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/adithya-venkat-kumar-520062231/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="resume.pdf" download="Adithya_Venkat_Kumar_Resume.pdf">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL (For Architecture Diagrams & Badges) -->
+  <div id="lightbox-modal" class="lightbox-modal" aria-hidden="true" role="dialog">
+    <div class="lightbox-backdrop" onclick="closeLightbox()"></div>
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close modal">&times;</button>
+      <div class="lightbox-content">
+        <img id="lightbox-img" src="" alt="Architecture Diagram" class="lightbox-img">
+        <h4 id="lightbox-caption" class="lightbox-caption"></h4>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Floating Button -->
+  <button id="back-to-top" class="back-to-top-btn" aria-label="Back to Top" title="Scroll to Top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
